@@ -1,1 +1,3 @@
 OKE SO GW BARU BELAJAR LAGI TTG GIT AND GITHUB BRO
+
+eh gw abis clone dari repo sendiri, dan sekarang gw mau coba push ni
